@@ -1,0 +1,72 @@
+👦 Tú: ¿como me organizo para estudiar?
+🤖 Bot: Puedes usar un horario de estudio y separar tiempo para cada materia. ¡También deja espacio para descansar!
+
+👦 Tú: como me organizo para estudiar
+🤖 Bot: Puedes usar un horario de estudio y separar tiempo para cada materia. ¡También deja espacio para descansar!
+
+👦 Tú: dame una frase motivadora
+🤖 Bot: ¡No tienes que ser perfecto, solo mejor que ayer!
+
+👦 Tú: 
+🤖 Bot: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: dame una frase motivadora
+🤖 Bot: ¡No tienes que ser perfecto, solo mejor que ayer!
+
+👦 Tú: salie
+🤖 Bot: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: cuando son las vacaciones
+🤖 Bot: Las vacaciones suelen ser en julio y diciembre, pero varía según el calendario escolar del año.
+
+👦 Tú: hola
+🤖 Bot: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: donde esta la biblioteca
+🤖 Bot: Consulta con un profesor o en recepción para que te indiquen la ubicación.
+
+👦 Tú: hay comedor escolar
+🤖 Bot: Depende del colegio. Pregunta en secretaría si hay servicio de comedor.
+
+👦 Tú: hola
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: frase motivadora
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: cuando es la matricula
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: como me organizo para estudiar
+🤖 BotColeg: Puedes usar un horario de estudio y separar tiempo para cada materia. ¡También deja espacio para descansar!
+
+👦 Tú: como me organizo para estudiar
+🤖 BotColeg: Puedes usar un horario de estudio y separar tiempo para cada materia. ¡También deja espacio para descansar!
+
+👦 Tú: como me matriculo
+🤖 BotColeg: Debes acercarte a la secretaría del colegio con tus documentos y llenar el formulario de matrícula. Consulta fechas exactas en el colegio.
+
+👦 Tú: puedo cambiarme de seccion
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: donde veo mis notas
+🤖 BotColeg: Puedes revisarlas en tu libreta, sistema virtual o preguntar a tus profesores.
+
+👦 Tú: que fecha inici la mas matricuakls del colegioo?
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: Cuando son las matriculas?
+🤖 BotColeg: Las matrículas suelen ser entre diciembre y marzo, pero pueden variar. Consulta directamente en tu colegio.
+
+👦 Tú: hola
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: como saber mi horario
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: hola
+🤖 BotColeg: Lo siento, no tengo una respuesta para eso. ¿Podrías preguntarme algo diferente?
+
+👦 Tú: como me matriculo
+🤖 BotColeg: Debes acercarte a la secretaría del colegio con tus documentos y llenar el formulario de matrícula. Consulta fechas exactas en el colegio.
+
